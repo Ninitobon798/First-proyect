@@ -1,0 +1,21 @@
+img{
+    width:400px;
+    height:300;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+h1{
+    text-align: center;
+    color:rgb(56, 96, 82);
+    font-size: 80px;
+    font-family:'Times New Roman', Times, serif;
+}
+body{
+    background-color: rgb(135, 198, 177);
+}
+h2{
+    color: rgb(56, 116, 116);
+}
